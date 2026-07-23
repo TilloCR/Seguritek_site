@@ -1,0 +1,10 @@
+{
+  "name": "petqrapp",
+  "version": "1.0.0",
+  "description": "Sistema de perfiles para mascotas via QR - Sin dependencias",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,18 @@
+{
+  "pets": [
+    {
+      "id": "MASCOTA1",
+      "registered": 1,
+      "pet_name": "paleta",
+      "pet_type": "Conejo",
+      "pet_breed": "casi sagua",
+      "pet_age": "2aÃ±os",
+      "owner_name": "victor matamoros",
+      "owner_phone": "61661189",
+      "owner_email": "tillomatab@gmail.com",
+      "owner_alt_phone": "61661189",
+      "photo": "/uploads/752658880_122142884187182364_3572472094266826498_n.jpg",
+      "password": "016ac1d2551495aa2ad524ed24dd539fcb3a4b2de851ba20ab03786ed0a262fdc49dab90a6114984904076ff8209f87557164da57c823420435714dac4be09cd"
+    }
+  ]
+}
